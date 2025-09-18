@@ -4,7 +4,7 @@
       "id": 1,
       "title": "State trong ReactJS",
       "author": "Nguyễn Văn A",
-      "content": "State là một đối tượng đặc biệt trong ReactJS, nó cho phép bạn lưu trữ và quản lý dữ liệu bên trong một component. Khi state thay đổi, React sẽ tự động cập nhật giao diện người dùng để phản ánh những thay đổi đó.",
+      "content": "State là một đối tượng trong ReactJS dùng để lưu trữ dữ liệu của component. Khi state thay đổi, component sẽ được render lại để phản ánh sự thay đổi đó trên giao diện người dùng.",
       "image": "https://reactjs.org/logo-og.png",
       "createdAt": "22/09/2024 07:55:26",
       "status": true

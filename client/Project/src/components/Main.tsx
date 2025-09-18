@@ -5,6 +5,7 @@ import axios from 'axios'
 import ModalInput from './ModalInput'
 import { useParams } from 'react-router'
 import { message, Modal } from 'antd'
+import '@ant-design/v5-patch-for-react-19';
 
 export type Post = {
     id: number,

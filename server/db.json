@@ -1,0 +1,57 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "State trong ReactJS",
+      "author": "Nguyễn Văn A",
+      "content": "State là một đối tượng đặc biệt trong ReactJS, nó cho phép bạn lưu trữ và quản lý dữ liệu bên trong một component. Khi state thay đổi, React sẽ tự động cập nhật giao diện người dùng để phản ánh những thay đổi đó.",
+      "image": "https://reactjs.org/logo-og.png",
+      "createdAt": "22/09/2024 07:55:26",
+      "status": true
+    },
+    {
+      "id": 2,
+      "title": "Props trong ReactJS",
+      "author": "Trần Thị B",
+      "content": "Props (viết tắt của properties) là một cơ chế trong ReactJS cho phép bạn truyền dữ liệu từ component cha xuống component con. Props giúp tạo ra các component tái sử dụng và linh hoạt hơn.",
+      "image": "https://reactjs.org/logo-og.png",
+      "createdAt": "22/09/2024 07:55:26",
+      "status": true
+    },
+    {
+      "id": 3,
+      "title": "Component trong ReactJS",
+      "author": "Lê Văn C",
+      "content": "Component là những khối xây dựng cơ bản của giao diện người dùng trong ReactJS. Mỗi component đại diện cho một phần cụ thể của giao diện và có thể chứa trạng thái (state) và thuộc tính (props).",
+      "image": "https://reactjs.org/logo-og.png",
+      "createdAt": "22/09/2024 07:55:26",
+      "status": false
+    },
+    {
+      "id": 4,
+      "title": "Lifecycle trong ReactJS",
+      "author": "Phạm Thị D",
+      "content": "Lifecycle (vòng đời) của một component trong ReactJS bao gồm các giai đoạn từ khi component được tạo ra, cập nhật và hủy bỏ. Hiểu về lifecycle giúp bạn quản lý hiệu quả các tài nguyên và tối ưu hóa hiệu suất ứng dụng.",
+      "image": "https://reactjs.org/logo-og.png",
+      "createdAt": "22/09/2024 07:55:26",
+      "status": true
+    },
+    {
+      "id": 5,
+      "title": "Hooks trong ReactJS",
+      "author": "Hoàng Văn E",
+      "content": "Hooks là một tính năng mới trong ReactJS (từ phiên bản 16.8) cho phép bạn sử dụng state và các tính năng khác của React mà không cần viết class. Các hook phổ biến bao gồm useState, useEffect, useContext, v.v.",
+      "image": "https://reactjs.org/logo-og.png",
+      "createdAt": "22/09/2024 07:55:26",
+      "status": false
+    },
+    {
+      "title": "React",
+      "image": "https://apple.ngocnguyen.vn/cdn/images/202409/goods_img/iphone-15-chinh-hang--like-new-99-G15594-1726994922856.png",
+      "content": "a",
+      "createdAt": "2025-09-18T02:28:20.377Z",
+      "status": true,
+      "id": 6
+    }
+  ]
+}
